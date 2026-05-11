@@ -1,9 +1,3 @@
-# Ecommerce-store
-
-Application consists of two parts:
-
-- this store
-- [admin panel](https://github.com/YegorKochetkov/ecommerce-admin)
 
 ## Demo
 
@@ -11,7 +5,6 @@ Application consists of two parts:
 
 ### [Open store](https://ecommerce-store-silk-seven.vercel.app/)
 
-### [Watch the video](https://youtu.be/icnjmznJg8E)
 
 ## Stack
 
